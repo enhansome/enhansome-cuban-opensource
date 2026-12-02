@@ -2037,7 +2037,7 @@
                 "open_issues": 3,
                 "owner": "fperdigon",
                 "repo": "ECG-BaseLineWander-Removal-Methods",
-                "stars": 49,
+                "stars": 48,
                 "topics": [
                   "baseline-wander-removal",
                   "ecg-signal",
@@ -3828,8 +3828,8 @@
                 "id": 101703070,
                 "language": "PHP",
                 "license": "MIT",
-                "last_commit": "2026-11-03T12:30:33Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-02T07:08:51Z",
+                "open_issues": 3,
                 "owner": "yceruto",
                 "repo": "symfony-ddd-skeleton",
                 "stars": 132,
@@ -4843,7 +4843,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T16:16:00.764Z",
+    "last_updated": "2026-12-02T21:43:25.650Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list of Cuban opensource projects. Just to know what is being openly developed in Cuba.",
