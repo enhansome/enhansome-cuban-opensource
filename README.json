@@ -420,7 +420,7 @@
             "id": 139487067,
             "language": "Dart",
             "license": null,
-            "last_commit": "2020-08-20T23:03:41Z",
+            "last_commit": "2026-12-16T21:59:23Z",
             "open_issues": 2,
             "owner": "aleguerra05",
             "repo": "metro_trans",
@@ -1172,7 +1172,7 @@
               "description": "is a simple bot for group management and fun. Live at @massickRemixBot.",
               "children": [],
               "repo_info": {
-                "archived": false,
+                "archived": true,
                 "description": null,
                 "homepage": null,
                 "id": 452014679,
@@ -1308,7 +1308,7 @@
             "id": 146609838,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-12-01T06:44:21Z",
+            "last_commit": "2027-01-01T19:58:28Z",
             "open_issues": 2,
             "owner": "jadolg",
             "repo": "DockerImageSave",
@@ -1396,7 +1396,7 @@
             "id": 88511749,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-10-30T13:36:31Z",
+            "last_commit": "2026-12-22T07:48:40Z",
             "open_issues": 1,
             "owner": "BackendStack21",
             "repo": "restana",
@@ -1428,7 +1428,7 @@
             "id": 175988627,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-10-30T13:36:34Z",
+            "last_commit": "2026-12-22T07:23:12Z",
             "open_issues": 1,
             "owner": "BackendStack21",
             "repo": "0http",
@@ -1455,6 +1455,30 @@
             "repo": "mailProc",
             "stars": 11,
             "topics": []
+          },
+          "first_seen": "2026-08-28T11:31:31.442Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Raptor.js",
+          "description": "Full Stack Web Framework for Node.js, is part of a branch maintained by Raptor Project a cuban opensource iniciative. This framework use express like core http handler, implement a based component architecture with several default components dedicated to Security (Access control, biometric protection) and more. You must download the raptor-cli tool from the NPM raptor-cli to create and run your project.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Node Full Stack Web Framework",
+            "homepage": null,
+            "id": 90284732,
+            "language": "CSS",
+            "license": null,
+            "last_commit": "2026-02-05T13:56:22Z",
+            "open_issues": 1,
+            "owner": "williamamed",
+            "repo": "Raptor.js",
+            "stars": 5,
+            "topics": [
+              "nodejs",
+              "webframework"
+            ]
           },
           "first_seen": "2026-08-28T11:31:31.442Z"
         },
@@ -1515,30 +1539,6 @@
               "php7",
               "phpunit",
               "phpunit7"
-            ]
-          },
-          "first_seen": "2026-08-28T11:31:31.442Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Raptor.js",
-          "description": "Full Stack Web Framework for Node.js, is part of a branch maintained by Raptor Project a cuban opensource iniciative. This framework use express like core http handler, implement a based component architecture with several default components dedicated to Security (Access control, biometric protection) and more. You must download the raptor-cli tool from the NPM raptor-cli to create and run your project.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Node Full Stack Web Framework",
-            "homepage": null,
-            "id": 90284732,
-            "language": "CSS",
-            "license": null,
-            "last_commit": "2026-02-05T13:56:22Z",
-            "open_issues": 1,
-            "owner": "williamamed",
-            "repo": "Raptor.js",
-            "stars": 4,
-            "topics": [
-              "nodejs",
-              "webframework"
             ]
           },
           "first_seen": "2026-08-28T11:31:31.442Z"
@@ -1793,7 +1793,7 @@
             "open_issues": 42,
             "owner": "swl-x",
             "repo": "MystiQ",
-            "stars": 595,
+            "stars": 596,
             "topics": [
               "audio",
               "conversion",
@@ -2122,7 +2122,7 @@
             "open_issues": 9,
             "owner": "Nenirey",
             "repo": "AWGG",
-            "stars": 119,
+            "stars": 121,
             "topics": []
           },
           "first_seen": "2026-08-28T11:31:31.442Z"
@@ -2357,11 +2357,11 @@
             "id": 485983950,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-30T06:00:54Z",
+            "last_commit": "2026-12-31T16:52:18Z",
             "open_issues": 6,
             "owner": "suitetecsa",
             "repo": "suitetecsa-sdk-python",
-            "stars": 8,
+            "stars": 9,
             "topics": [
               "etecsa",
               "etecsa-services",
@@ -2436,6 +2436,35 @@
         },
         {
           "node_type": "item",
+          "title": "simple-backup",
+          "description": "a simple way to backup a directory using the storage server with Amazon S3 compatible API like (Minio, Spaces)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A simple way to backup a directory using the storage server with Amazon S3 compatible API like (Minio, Spaces)",
+            "homepage": null,
+            "id": 163609692,
+            "language": "Go",
+            "license": "Apache-2.0",
+            "last_commit": "2019-01-03T03:37:58Z",
+            "open_issues": 0,
+            "owner": "alejandrojnm",
+            "repo": "simple-backup",
+            "stars": 6,
+            "topics": [
+              "backup",
+              "backup-script",
+              "digitalocean",
+              "minio",
+              "s3",
+              "spaces",
+              "utility"
+            ]
+          },
+          "first_seen": "2026-08-28T11:31:31.442Z"
+        },
+        {
+          "node_type": "item",
           "title": "cuota_datos",
           "description": "Cuota Datos is an application and script used to know the mobile data quota status of your Etecsa account from the Windows console or from the Linux console.",
           "children": [],
@@ -2452,35 +2481,6 @@
             "repo": "cuota_datos",
             "stars": 5,
             "topics": []
-          },
-          "first_seen": "2026-08-28T11:31:31.442Z"
-        },
-        {
-          "node_type": "item",
-          "title": "simple-backup",
-          "description": "a simple way to backup a directory using the storage server with Amazon S3 compatible API like (Minio, Spaces)",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A simple way to backup a directory using the storage server with Amazon S3 compatible API like (Minio, Spaces)",
-            "homepage": null,
-            "id": 163609692,
-            "language": "Go",
-            "license": "Apache-2.0",
-            "last_commit": "2019-01-03T03:37:58Z",
-            "open_issues": 0,
-            "owner": "alejandrojnm",
-            "repo": "simple-backup",
-            "stars": 5,
-            "topics": [
-              "backup",
-              "backup-script",
-              "digitalocean",
-              "minio",
-              "s3",
-              "spaces",
-              "utility"
-            ]
           },
           "first_seen": "2026-08-28T11:31:31.442Z"
         },
@@ -2631,8 +2631,8 @@
             "id": 290204015,
             "language": "Go",
             "license": null,
-            "last_commit": "2026-04-11T10:19:07Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-21T22:24:17Z",
+            "open_issues": 0,
             "owner": "jadolg",
             "repo": "clipu",
             "stars": 2,
@@ -3305,7 +3305,7 @@
                     "id": 188700531,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-25T10:30:04Z",
+                    "last_commit": "2026-12-25T13:38:54Z",
                     "open_issues": 7,
                     "owner": "BackendStack21",
                     "repo": "fast-gateway",
@@ -3367,7 +3367,7 @@
                     "open_issues": 7,
                     "owner": "jkyberneees",
                     "repo": "fastify-gateway",
-                    "stars": 111,
+                    "stars": 110,
                     "topics": [
                       "api-gateway",
                       "fastify",
@@ -3411,7 +3411,7 @@
                     "id": 189103424,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-15T19:50:42Z",
+                    "last_commit": "2026-12-11T13:20:30Z",
                     "open_issues": 2,
                     "owner": "BackendStack21",
                     "repo": "http-cache-middleware",
@@ -3529,7 +3529,7 @@
                     "id": 251323992,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2020-12-08T21:34:43Z",
+                    "last_commit": "2026-12-14T17:10:39Z",
                     "open_issues": 1,
                     "owner": "BackendStack21",
                     "repo": "http-lambda-proxy",
@@ -3592,8 +3592,8 @@
                     "id": 164021531,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-07-18T08:34:33Z",
-                    "open_issues": 0,
+                    "last_commit": "2026-12-27T14:50:19Z",
+                    "open_issues": 2,
                     "owner": "BackendStack21",
                     "repo": "middleware-if-unless",
                     "stars": 4,
@@ -3613,7 +3613,7 @@
                     "id": 189090207,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-10-21T18:16:21Z",
+                    "last_commit": "2026-12-14T17:06:36Z",
                     "open_issues": 0,
                     "owner": "BackendStack21",
                     "repo": "on-http-end",
@@ -3828,11 +3828,11 @@
                 "id": 101703070,
                 "language": "PHP",
                 "license": "MIT",
-                "last_commit": "2026-12-02T07:08:51Z",
-                "open_issues": 3,
+                "last_commit": "2026-12-06T09:45:00Z",
+                "open_issues": 1,
                 "owner": "yceruto",
                 "repo": "symfony-ddd-skeleton",
-                "stars": 132,
+                "stars": 131,
                 "topics": [
                   "ddd",
                   "ddd-architecture",
@@ -4323,11 +4323,11 @@
                 "id": 11436765,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2024-04-27T20:52:14Z",
+                "last_commit": "2026-12-21T12:48:53Z",
                 "open_issues": 0,
                 "owner": "yceruto",
                 "repo": "django-ajax",
-                "stars": 323,
+                "stars": 322,
                 "topics": [
                   "ajax",
                   "django-framework",
@@ -4350,11 +4350,11 @@
                 "id": 162996334,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-05T08:55:04Z",
+                "last_commit": "2026-12-27T12:29:36Z",
                 "open_issues": 0,
                 "owner": "lorinkoz",
                 "repo": "django-pgschemas",
-                "stars": 161,
+                "stars": 160,
                 "topics": [
                   "django",
                   "multi-tenancy",
@@ -4628,8 +4628,8 @@
                 "id": 242193542,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-08-09T16:10:45Z",
-                "open_issues": 3,
+                "last_commit": "2026-12-27T02:19:18Z",
+                "open_issues": 0,
                 "owner": "mrbrazzi",
                 "repo": "my_django_celery_stack",
                 "stars": 2,
@@ -4843,7 +4843,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T21:43:25.650Z",
+    "last_updated": "2027-01-02T06:48:01.260Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list of Cuban opensource projects. Just to know what is being openly developed in Cuba.",
@@ -4855,7 +4855,7 @@
       "open_issues": 10,
       "owner": "cuban-opensourcers",
       "repo": "cuban-opensource",
-      "stars": 202,
+      "stars": 203,
       "topics": [
         "awesome-list",
         "cuba",

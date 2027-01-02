@@ -26,14 +26,14 @@ Awesome list of Cuban open source projects. Just to know what is being openly de
 * [Covid19 Cuba](https://github.com/covid19cuba/covid19cuba-app) ⭐ 46 | 🐛 7 | 🌐 Dart | 📅 2020-09-04: Mobile application of Covid19 Cuba Data project implemented with Flutter <https://covid19cubadata.github.io>
 * [FotoRecarga](https://github.com/daxslab/fotorecarga) ⭐ 20 | 🐛 0 | 🌐 Java | 📅 2020-04-20: Easily reload credit from ETECSA coupons using the camera on your smartphone.
 * [Es WIFI\_ETECSA?](https://github.com/daxslab/es_wifi_etecsa) ⭐ 16 | 🐛 3 | 🌐 Java | 📅 2018-12-27: Checks for security vulnerabilities while connecting to WIFI\_ETECSA.
-* [MetroTrans](https://github.com/aleguerra05/metro_trans) ⭐ 10 | 🐛 2 | 🌐 Dart | 📅 2020-08-20: Transaction viewer for Transfermovil Cuban app.
+* [MetroTrans](https://github.com/aleguerra05/metro_trans) ⭐ 10 | 🐛 2 | 🌐 Dart | 📅 2026-12-16: Transaction viewer for Transfermovil Cuban app.
 * [BankDroid](https://github.com/rlazom/BankDroid) ⭐ 8 | 🐛 0 | 🌐 Dart | 📅 2020-12-14: Transfermovil messages' cool interpreter.
 * [ShakeItOff](https://github.com/jadolg/ShakeItOff) ⭐ 8 | 🐛 0 | 🌐 Java | 📅 2026-07-23: Turn off your Android phone screen by shaking it.
 * [UCIntlm](https://github.com/jadolg/UCIntlm) ⚠️ Archived: ntlm proxy (no root required) for Android.
 * [HogarEnCuba](https://github.com/daxslab/hogarencuba-mobile) ⭐ 6 | 🐛 0 | 🌐 Dart | 📅 2020-12-22: Client for [www.hogarencuba.com](http://www.hogarencuba.com) made in Flutter.
 * [PorLaLivreApp](https://github.com/garciaguimeras/PorLaLivreApp) ⭐ 5 | 🐛 0 | 🌐 Java | 📅 2019-07-03: Android app to check listings in [www.porlalivre.com](http://www.porlalivre.com) while offline.
 * [Cuba Weather](https://github.com/leynier/cuba-weather-flutter) ⭐ 4 | 🐛 0 | 🌐 Dart | 📅 2020-06-03: Mobile client application for [www.redcuba.cu](https://www.redcuba.cu) weather API. Given a location in Cuba, if it is within the permitted locations, meteorological data on the location is obtained.
-* [daxSmail](https://github.com/daxslab/daxSmail) ⭐ 4 | 🐛 8 | 🌐 Java | 📅 2015-12-16: Email client based on [k9mail](https://github.com/k9mail/k-9) ⭐ 14,333 | 🐛 1,121 | 🌐 Kotlin | 📅 2026-12-02 with some changes to simplify configuring Nauta email accounts.
+* [daxSmail](https://github.com/daxslab/daxSmail) ⭐ 4 | 🐛 8 | 🌐 Java | 📅 2015-12-16: Email client based on [k9mail](https://github.com/k9mail/k-9) ⭐ 14,498 | 🐛 1,200 | 🌐 Kotlin | 📅 2026-12-30 with some changes to simplify configuring Nauta email accounts.
 * [Escala Geriátrica](https://github.com/daxslab/escala-geriatrica) ⭐ 3 | 🐛 0 | 🌐 JavaScript | 📅 2019-12-01: "Escala Geriátrica de Evaluación Funcional Global" is an instrument used in Cuba to evaluate elder people autonomy. This is an Android implementation.
 * [Rellama](https://github.com/Nenirey/Rellama) ⭐ 2 | 🐛 0 | 🌐 Java | 📅 2020-09-15: This is an Radial app using lamw, Lazarus and Free Pascal, download in [apklis](https://www.apklis.cu/application/com.example.appintentdemo3).
 * [QvaPay](https://github.com/qvapay/qp): Aplicación móvil de la pasarela de pagos QvaPay.
@@ -82,7 +82,7 @@ Awesome list of Cuban open source projects. Just to know what is being openly de
 * [web\_podcast](https://github.com/rocana95/web-podcast) ⭐ 5 | 🐛 24 | 🌐 JavaScript | 📅 2023-01-05 bot serving ElEnjambre podcasts via Telegram.
 * [binarycoffee\_bot](https://github.com/dcs-community/binarycoffee_bot) ⭐ 4 | 🐛 4 | 🌐 Python | 📅 2026-05-31 It is the official bot of the Binary Coffee community, it keeps the [Telegram channel](https://t.me/binarycoffeedev) updated with the latest articles
 * [Covid19 Cuba](https://github.com/correaleyval/covid19cuba_bot) ⭐ 4 | 🐛 1 | 🌐 Python | 📅 2020-04-13 Bot para dar seguimiento a la pandemia de COVID-19 en Cuba.
-* [tg-telegraf-bot](https://github.com/M4ss1ck/tg-telegraf-bot) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2024-07-25 is a simple bot for group management and fun. Live at [@massickRemixBot](https://t.me/massickRemixBot).
+* [tg-telegraf-bot](https://github.com/M4ss1ck/tg-telegraf-bot) ⚠️ Archived is a simple bot for group management and fun. Live at [@massickRemixBot](https://t.me/massickRemixBot).
 * [longPollRobot](https://github.com/M4ss1ck/longPollRobot) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2022-05-01 sends polls with more than 10 options and they will be divided equally using a command.
 
 ## Catalogs
@@ -95,19 +95,19 @@ Awesome list of Cuban open source projects. Just to know what is being openly de
 
 ## Docker
 
-* [DockerImageSave](https://github.com/jadolg/DockerImageSave) ⭐ 94 | 🐛 2 | 🌐 Go | 📅 2026-12-01 Saves docker images on a remote host and allows you to download them to circumvent Docker censorship on Cuba
+* [DockerImageSave](https://github.com/jadolg/DockerImageSave) ⭐ 94 | 🐛 2 | 🌐 Go | 📅 2027-01-01 Saves docker images on a remote host and allows you to download them to circumvent Docker censorship on Cuba
 * [Portainer Stack Utils](https://github.com/greenled/portainer-stack-utils) ⭐ 75 | 🐛 14 | 🌐 Go | 📅 2025-12-05 CLI client for [Portainer](https://portainer.io/)
 * [SimpleStaticServer](https://github.com/PhaserEditor2D/SimpleStaticServer/) ⭐ 1 | 🐛 0 | 🌐 Go | 📅 2021-07-08 Zero-configuration server for static files. Optimized for HTML5 games and Single Page Applications. Made with Go.
 * [restana-static](https://hub.docker.com/r/kyberneees/restana-static) Efficiently serve static files using Node.js and Docker containers: <https://itnext.io/restana-static-serving-the-frontend-with-node-js-beyond-nginx-e45fdb2e49cb>
 
 ## Frameworks
 
-* [restana](https://github.com/jkyberneees/ana) ⭐ 469 | 🐛 1 | 🌐 JavaScript | 📅 2026-10-30 Super fast and minimalist web framework for building REST micro-services.
-* [0http](https://github.com/jkyberneees/0http) ⭐ 168 | 🐛 1 | 🌐 JavaScript | 📅 2026-10-30 Cero friction HTTP request router/framework. The need for speed!
+* [restana](https://github.com/jkyberneees/ana) ⭐ 469 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-22 Super fast and minimalist web framework for building REST micro-services.
+* [0http](https://github.com/jkyberneees/0http) ⭐ 168 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-22 Cero friction HTTP request router/framework. The need for speed!
 * [mailProc](https://github.com/daxslab/mailProc) ⭐ 11 | 🐛 5 | 🌐 Python | 📅 2023-12-19: Mail based services microframework.
+* [Raptor.js](http://github.com/williamamed/Raptor.js) ⭐ 5 | 🐛 1 | 🌐 CSS | 📅 2026-02-05: Full Stack Web Framework for Node.js, is part of a branch maintained by Raptor Project a cuban opensource iniciative. This framework use express like core http handler, implement a based component architecture with several default components dedicated to Security (Access control, biometric protection) and more. You must download the raptor-cli tool from the NPM [raptor-cli](https://www.npmjs.com/package/raptor-cli) to create and run your project.
 * [StratusPHP](https://github.com/thenlabs/stratus-php) ⭐ 5 | 🐛 2 | 🌐 PHP | 📅 2024-11-06 PHP framework for creating single page applications using the event-driven programming paradigm.
 * [PyramidalTests](https://github.com/andaniel05/PyramidalTests) ⭐ 4 | 🐛 1 | 🌐 PHP | 📅 2026-01-28: Extends applications of PHPUnit to the BDD field.
-* [Raptor.js](http://github.com/williamamed/Raptor.js) ⭐ 4 | 🐛 1 | 🌐 CSS | 📅 2026-02-05: Full Stack Web Framework for Node.js, is part of a branch maintained by Raptor Project a cuban opensource iniciative. This framework use express like core http handler, implement a based component architecture with several default components dedicated to Security (Access control, biometric protection) and more. You must download the raptor-cli tool from the NPM [raptor-cli](https://www.npmjs.com/package/raptor-cli) to create and run your project.
 * [GluePHP](https://github.com/GlueApps/GluePHP) ⭐ 3 | 🐛 0 | 🌐 PHP | 📅 2018-04-20: Single page applications development framework using the event driven development paradigm.
 * [ComposedViews](https://github.com/thenlabs/composed-views) ⭐ 0 | 🐛 1 | 🌐 PHP | 📅 2026-04-18: A PHP framework for build redistributables views and compiled from objects.
 
@@ -123,7 +123,7 @@ Awesome list of Cuban open source projects. Just to know what is being openly de
 
 ## Integrated Development Environments (IDEs)
 
-* [Phaser Editor 2D](https://github.com/PhaserEditor2D/PhaserEditor2D-v3) ⭐ 504 | 🐛 83 | 🌐 JavaScript | 📅 2024-04-25: A complete & visual editor for making HTML5 2D games ([website](https://phasereditor2d.com)). Games are based on the Phaser framework.
+* [Phaser Editor 2D](https://github.com/PhaserEditor2D/PhaserEditor2D-v3) ⭐ 507 | 🐛 83 | 🌐 JavaScript | 📅 2024-04-25: A complete & visual editor for making HTML5 2D games ([website](https://phasereditor2d.com)). Games are based on the Phaser framework.
 
 ## Internet of Things (IoT)
 
@@ -138,7 +138,7 @@ Awesome list of Cuban open source projects. Just to know what is being openly de
 
 ## Multimedia
 
-* [MystiQ](https://github.com/llamaret/MystiQ/) ⭐ 595 | 🐛 42 | 🌐 C++ | 📅 2024-06-12: Qt5/C++ FFmpeg Media Converter.
+* [MystiQ](https://github.com/llamaret/MystiQ/) ⭐ 596 | 🐛 42 | 🌐 C++ | 📅 2024-06-12: Qt5/C++ FFmpeg Media Converter.
 * [VideoMorph](https://github.com/videomorph-dev/videomorph) ⭐ 100 | 🐛 8 | 🌐 Python | 📅 2024-01-04: GUI wrapper for ffmpeg.
 * [LazView](https://github.com/Nenirey/LazView) ⭐ 18 | 🐛 1 | 🌐 Pascal | 📅 2025-12-01: imagen viewer written in Free Pascal and Lazarus
 * [Picta Downloader GUI](https://github.com/oleksis/picta-dl-gui) ⭐ 16 | 🐛 1 | 🌐 C++ | 📅 2022-01-15: allows you to download audiovisual content from [Picta](https://www.picta.cu/)
@@ -175,7 +175,7 @@ Awesome list of Cuban open source projects. Just to know what is being openly de
 
 ## System
 
-* [AWGG](https://github.com/Nenirey/AWGG) ⭐ 119 | 🐛 9 | 🌐 Pascal | 📅 2025-11-24: advanced Wget GUI.
+* [AWGG](https://github.com/Nenirey/AWGG) ⭐ 121 | 🐛 9 | 🌐 Pascal | 📅 2025-11-24: advanced Wget GUI.
 * [NautaPy](https://github.com/atscub/nautapy) ⭐ 43 | 🐛 8 | 🌐 Python | 📅 2023-07-21: Python API + CLI to Nauta captive portal.
 * [MailAD](https://github.com/stdevPavelmc/mailad) ⭐ 37 | 🐛 11 | 🌐 Shell | 📅 2026-06-04: Full mail server configuration script, with the user's base from Samba/Windows Active Directory, manage users directly in the RSAT
 * [PsiphonQt](https://github.com/rsanjuan87/PsiphonQt) ⭐ 35 | 🐛 4 | 🌐 C++ | 📅 2023-08-05: A Psiphon GUI client builded in Qt
@@ -185,19 +185,19 @@ Awesome list of Cuban open source projects. Just to know what is being openly de
 * [nauta-cli](https://github.com/ateijelo/nauta-cli) ⭐ 13 | 🐛 5 | 🌐 Python | 📅 2021-05-28: command line utility to manage Nauta captive portal.
 * [Multicp](https://github.com/daxslab/multicp) ⭐ 11 | 🐛 0 | 🌐 Python | 📅 2015-12-01: Copy files to multiple destinations faster.
 * [Extend2VNC](https://github.com/fperdigon/Extend2VNC) ⭐ 9 | 🐛 0 | 🌐 Python | 📅 2020-05-16: Extend2VNC can extend the screen of your Linux computer wirelessly using a virtual video interface and vncserver.
-* [suitetecsa-sdk-python](https://github.com/SuitETECSA/suitetecsa-sdk-python) ⭐ 8 | 🐛 6 | 🌐 Python | 📅 2026-11-30: A python library that makes it easy for you to interact with ETECSA's web services.
+* [suitetecsa-sdk-python](https://github.com/SuitETECSA/suitetecsa-sdk-python) ⭐ 9 | 🐛 6 | 🌐 Python | 📅 2026-12-31: A python library that makes it easy for you to interact with ETECSA's web services.
 * [nauta-cli](https://github.com/atscub/nauta-cli) ⭐ 7 | 🐛 3 | 🌐 Python | 📅 2020-03-07: fork on the previous.
 * [Nauta.Net](https://github.com/garciaguimeras/Nauta.Net) ⭐ 7 | 🐛 0 | 🌐 C# | 📅 2020-07-12: Windows desktop app to authenticate in Nauta network.
 * [awstail](https://github.com/yorodm/awstail) ⭐ 6 | 🐛 1 | 🌐 Rust | 📅 2021-01-20: Like `tail -f` for AWS Logs.
+* [simple-backup](https://github.com/alejandrojnm/simple-backup) ⭐ 6 | 🐛 0 | 🌐 Go | 📅 2019-01-03: a simple way to backup a directory using the storage server with Amazon S3 compatible API like (Minio, Spaces)
 * [cuota\_datos](https://github.com/JosueCarballo/cuota_datos) ⚠️ Archived: Cuota Datos is an application and script used to know the mobile data quota status of your Etecsa account from the Windows console or from the Linux console.
-* [simple-backup](https://github.com/alejandrojnm/simple-backup) ⭐ 5 | 🐛 0 | 🌐 Go | 📅 2019-01-03: a simple way to backup a directory using the storage server with Amazon S3 compatible API like (Minio, Spaces)
 * [jNauta](https://github.com/garciaguimeras/jnauta) ⭐ 4 | 🐛 0 | 🌐 Java | 📅 2023-05-22: incomplete library to manipulate Nauta emails accounts and authenticate in Nauta network.
 * [cuba-weather-dart](https://github.com/leynier/cuba-weather-dart) ⭐ 3 | 🐛 0 | 🌐 Dart | 📅 2020-03-08: Dart client for [redcuba.cu](https://www.redcuba.cu) weather API.
 * [DeVil](https://github.com/garciaguimeras/DeVil) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2013-02-12: Python library to create daemon apps for GNU/Linux systems.
 * [mdexportab](https://github.com/stdevPavelmc/mdexportab) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2020-04-23: Handy script to export MDaemon's WorlClient addressbooks for all users in the domain in case of a migration
 * [openvpn-install](https://github.com/sysadminsdecuba/openvpn-install) ⭐ 2 | 🐛 0 | 🌐 Shell | 📅 2019-09-30: OpenVPN fast installer for Debian and Ubuntu.
 * [VintageReader](https://github.com/garciaguimeras/VintageReader) ⭐ 2 | 🐛 0 | 🌐 C# | 📅 2016-10-20: console ePub reader
-* [clipu](https://github.com/jadolg/clipu) ⭐ 2 | 🐛 1 | 🌐 Go | 📅 2026-04-11: Yet another tool to share your clipboard amongst devices in your local network.
+* [clipu](https://github.com/jadolg/clipu) ⭐ 2 | 🐛 0 | 🌐 Go | 📅 2026-12-21: Yet another tool to share your clipboard amongst devices in your local network.
 
 ### Desktop
 
@@ -254,20 +254,20 @@ Awesome list of Cuban open source projects. Just to know what is being openly de
 
 #### Node.js
 
-* [fast-gateway](https://github.com/jkyberneees/fast-gateway) ⭐ 323 | 🐛 7 | 🌐 JavaScript | 📅 2026-11-25 A Node.js API Gateway for the masses! <https://itnext.io/a-js-api-gateway-for-the-masses-a12fdb9e961c>
+* [fast-gateway](https://github.com/jkyberneees/fast-gateway) ⭐ 323 | 🐛 7 | 🌐 JavaScript | 📅 2026-12-25 A Node.js API Gateway for the masses! <https://itnext.io/a-js-api-gateway-for-the-masses-a12fdb9e961c>
 * [fast-proxy](https://github.com/fastify/fast-proxy) ⚠️ Archived HTTP proxy library. So you can forward your HTTP request to another server.
-* [k-fastify-gateway](https://github.com/jkyberneees/fastify-gateway) ⭐ 111 | 🐛 7 | 🌐 JavaScript | 📅 2023-06-03 A Node.js API Gateway that just works! (based on fastify)
+* [k-fastify-gateway](https://github.com/jkyberneees/fastify-gateway) ⭐ 110 | 🐛 7 | 🌐 JavaScript | 📅 2023-06-03 A Node.js API Gateway that just works! (based on fastify)
 * [keycloak-backend](https://github.com/jkyberneees/keycloak-backend) ⭐ 72 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-30 Keycloak Node.js minimalist connector for backend services integration.
-* [http-cache-middleware](https://github.com/jkyberneees/http-cache-middleware) ⭐ 30 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-15 HTTP caching made simple!
+* [http-cache-middleware](https://github.com/jkyberneees/http-cache-middleware) ⭐ 30 | 🐛 2 | 🌐 JavaScript | 📅 2026-12-11 HTTP caching made simple!
 * [distributed-eventemitter](https://github.com/jkyberneees/distributed-eventemitter) ⭐ 25 | 🐛 0 | 🌐 JavaScript | 📅 2016-10-31 The ultra fast, distributed (multi process and multi server), STOMP based event emitter for Node.js!
 * [hydra-integration](https://github.com/jkyberneees/hydra-integration) ⭐ 14 | 🐛 17 | 🌐 JavaScript | 📅 2023-01-05 Minimalist 'hydra integration' module, intended for Node.js web frameworks integration.
 * [fastify-msgpack](https://github.com/kenriortega/fastify-msgpack) ⭐ 10 | 🐛 0 | 🌐 JavaScript | 📅 2021-05-18 Fastify and MessagePack, together at last. Uses @msgpack/msgpack by default.
 * [string-mismatch.js](https://github.com/wil92/string-mismatch) ⭐ 9 | 🐛 5 | 🌐 TypeScript | 📅 2026-08-20 It is a NodeJS library to see the differences between two strings. It has 3 algorithms with different computational complexities.
-* [http-lambda-proxy](https://github.com/jkyberneees/http-lambda-proxy) ⭐ 8 | 🐛 1 | 🌐 JavaScript | 📅 2020-12-08 Proxy HTTP requests to AWS Lambda.
+* [http-lambda-proxy](https://github.com/jkyberneees/http-lambda-proxy) ⭐ 8 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-14 Proxy HTTP requests to AWS Lambda.
 * [bull-queue-manager](https://github.com/jkyberneees/bull-queue-manager) ⭐ 7 | 🐛 0 | 🌐 JavaScript | 📅 2017-04-18 Minimalist queue manager based on bull.
 * [nacl-signature](https://github.com/jkyberneees/nacl-signature) ⭐ 5 | 🐛 0 | 🌐 JavaScript | 📅 2020-04-07 JavaScript module to sign/verify data using NaCL crypto library (TweetNaCL.js)
-* [middleware-if-unless](https://github.com/jkyberneees/middleware-if-unless) ⭐ 4 | 🐛 0 | 🌐 JavaScript | 📅 2026-07-18 Invokes connect-like middleware if / unless routing criteria matches. Inspired on express-unless module.
-* [on-http-end](https://github.com/jkyberneees/on-http-end) ⭐ 3 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-21 Allows to capture HTTP response content and headers on request end.
+* [middleware-if-unless](https://github.com/jkyberneees/middleware-if-unless) ⭐ 4 | 🐛 2 | 🌐 JavaScript | 📅 2026-12-27 Invokes connect-like middleware if / unless routing criteria matches. Inspired on express-unless module.
+* [on-http-end](https://github.com/jkyberneees/on-http-end) ⭐ 3 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-14 Allows to capture HTTP response content and headers on request end.
 * [agnostic-http-error-handler](https://github.com/jkyberneees/http-error-handler) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2020-03-30 Node.js framework agnostic HTTP error handler.
 * [hydra-dashboard](https://github.com/jkyberneees/hydra-dashboard) ⭐ 1 | 🐛 9 | 🌐 JavaScript | 📅 2023-01-07 Hydra cluster dashboard/router application.
 * [hydra-plugin-http](https://github.com/jkyberneees/hydra-plugin-http) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2019-12-30 Hydra plugin that adds traditional HTTP requests, routing and proxy capabilities to your hydra micro-service cluster.
@@ -285,7 +285,7 @@ Awesome list of Cuban open source projects. Just to know what is being openly de
 
 ### PHP
 
-* [symfony-skeleton-vkernel](https://github.com/yceruto/symfony-skeleton-vkernel) ⭐ 132 | 🐛 3 | 🌐 PHP | 📅 2026-12-02: Start point to build multiple Symfony applications with shared config, code and vendors in the same place/repo.
+* [symfony-skeleton-vkernel](https://github.com/yceruto/symfony-skeleton-vkernel) ⭐ 131 | 🐛 1 | 🌐 PHP | 📅 2026-12-06: Start point to build multiple Symfony applications with shared config, code and vendors in the same place/repo.
 * [yii2-taggedview](https://github.com/daxslab/yii2-taggedview) ⭐ 11 | 🐛 2 | 🌐 PHP | 📅 2021-08-25: Yii2 extension to add standard HTML metatags and social one (Open Graph and Twitter Cards) in order to crontribute to webiste SEO.
 * [yii2-thumbnailer](https://github.com/daxslab/yii2-thumbnailer) ⭐ 9 | 🐛 2 | 🌐 PHP | 📅 2024-06-25: Yii2 extension to generate (any size) thumbnails for any image on the fly.
 * [fastcode-ci](https://github.com/cjamcu/fastcode-ci) ⚠️ Archived: CLI commands for CodeIgniter 4 that allows to quickly create repetitive code.
@@ -311,8 +311,8 @@ Awesome list of Cuban open source projects. Just to know what is being openly de
 ### Python
 
 * [django-reactor](https://github.com/edelvalle/reactor) ⭐ 637 | 🐛 18 | 🌐 Python | 📅 2025-02-10: Django implementation of Phoenix LiveView.
-* [django-ajax](https://github.com/yceruto/django-ajax) ⭐ 323 | 🐛 0 | 🌐 Python | 📅 2024-04-27: Django library for AJAX operations.
-* [django-pgschemas](https://github.com/lorinkoz/django-pgschemas) ⭐ 161 | 🐛 0 | 🌐 Python | 📅 2026-11-05: Django multi-tenancy using PostgreSQL schemas.
+* [django-ajax](https://github.com/yceruto/django-ajax) ⭐ 322 | 🐛 0 | 🌐 Python | 📅 2026-12-21: Django library for AJAX operations.
+* [django-pgschemas](https://github.com/lorinkoz/django-pgschemas) ⭐ 160 | 🐛 0 | 🌐 Python | 📅 2026-12-27: Django multi-tenancy using PostgreSQL schemas.
 * [django-partial-date](https://github.com/ktowen/django_partial_date) ⭐ 23 | 🐛 4 | 🌐 Python | 📅 2022-01-20: Django custom model field for partial dates with the form YYYY, YYYY-MM, YYYY-MM-DD.
 * [django-js-choices](https://github.com/lorinkoz/django-js-choices) ⭐ 18 | 🐛 1 | 🌐 Python | 📅 2024-10-15: JavaScript model's fields choices handling for Django.
 * [TextMadeWeb](https://github.com/jadolg/TextMadeWeb) ⚠️ Archived A website to open other websites in text only mode. Example here [txtmdweb](https://txtmdweb.herokuapp.com)
@@ -324,7 +324,7 @@ Awesome list of Cuban open source projects. Just to know what is being openly de
 * [web2py-thumbnails](https://github.com/daxslab/web2py-thumbnails) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2015-06-26: Thumbnails plugin for the web2py framework.
 * [HTTP2COM](https://github.com/codeadict/HTTP2COM) ⭐ 2 | 🐛 2 | 🌐 Python | 📅 2014-06-21: Windows Service that makes bi-directional proxy between HTTP and Serial Port. Can be used for web apps to access the local hardware from the brwser.
 * [http-requests](https://github.com/JoseVL92/http-requests) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2022-05-19: HTTP sync / sync library that works with both: requests and aiohttp, exploiting the best of each one.
-* [my-django-celery-stack](https://github.com/mrbrazzi/my_django_celery_stack.git) ⭐ 2 | 🐛 3 | 🌐 Python | 📅 2026-08-09: Implementation of Producer-Consumer using Docker containers with Django App, Celery Worker & Beat and RabbitMQ.
+* [my-django-celery-stack](https://github.com/mrbrazzi/my_django_celery_stack.git) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2026-12-27: Implementation of Producer-Consumer using Docker containers with Django App, Celery Worker & Beat and RabbitMQ.
 * [Spia](https://github.com/daxslab/spia) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2019-06-03: Simple Python internationalization API.
 * [web2py-media-gallery](https://github.com/daxslab/web2py-media-gallery) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2015-12-02: Global media gallery plugin for web2py
 * [quotation\_followup](https://github.com/codeadict/quotation_followup) ⭐ 1 | 🐛 0 | 🌐 PHP | 📅 2014-05-20: Odoo (Formerly OpenERP) module to follow up quotations by mail.
@@ -342,4 +342,4 @@ Awesome list of Cuban open source projects. Just to know what is being openly de
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
